@@ -1,0 +1,11 @@
+1. Fastest Algorithm?
+    Policy Iteration, then Value Iteration, then, Q-Learning
+
+2. (a) How does the discount factor 𝛾 affect Value function magnitude?
+        Increasing 𝛾 increases the magnitude of the value function because future rewards are discounted less and therefore contribute more to V(s)
+
+    (b) How does the discount factor 𝛾 affect preference for long-term vs short-term rewards?
+        A higher discount factor encourages long-term planning, while a lower discount factor leads to short-sighted, greedy behavior focused on immediate rewards.
+
+    (c) How does the discount factor 𝛾 affect Policy behavior?
+        Increasing the discount factor makes the policy more future-oriented and strategic, while decreasing it results in a greedy, short-term policy.
